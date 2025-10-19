@@ -35,7 +35,7 @@ namespace DDTestmod.Patches
             Debug.Log("added new levels");
 
             RectTransform levelBarRC = __instance.transform.GetComponent<RectTransform>();
-            levelBarRC.sizeDelta = new Vector2(levelBarRC.sizeDelta.x, (float)(3.294 * __instance.transform.childCount)); // extends the yellow line down, edit: the fuckin what? i dont remember what this extends
+            levelBarRC.sizeDelta = new Vector2(levelBarRC.sizeDelta.x, (float)(3.294 * __instance.transform.childCount)); // extends the yellow line that connects between level upgrades down, default: 98.8 with 30 items
 
             RectTransform mainHolderRC = __instance.transform.parent.GetComponent<RectTransform>();
             mainHolderRC.sizeDelta = new Vector2(mainHolderRC.sizeDelta.x, (float)(3.5 * __instance.transform.childCount)); // extends the size of the scrollable menu, original is 105 with 30 items
